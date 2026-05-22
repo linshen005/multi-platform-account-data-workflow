@@ -1,0 +1,30 @@
+{
+  "name": "multi-platform-account-data-workflow",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "dev": "tsx src/cli.ts",
+    "spike:web": "tsx src/spikeServer.ts",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "template:create": "tsx scripts/createAccountTemplate.ts",
+    "codex:run:baidu": "tsx src/cli.ts 4月 --platform=百度营销 --manual",
+    "install:browsers": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright": "^1.54.0",
+    "tsx": "^4.19.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
